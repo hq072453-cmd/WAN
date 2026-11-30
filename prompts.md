@@ -1,3 +1,5 @@
+<img width="1536" height="2752" alt="Gemini_Generated_Image_vkdmyxvkdmyxvkdm" src="https://github.com/user-attachments/assets/a1af8ae8-6f98-441f-a532-e3b62796cb68" />
+<img width="1536" height="2752" alt="Gemini_Generated_Image_9d6wrl9d6wrl9d6w" src="https://github.com/user-attachments/assets/0a44dfd4-6f6a-4f9e-88cc-ecfc153c8669" />
 # WAN: AI Character & Prompt Studio
 
 An open-source collection of consistent AI character designs, multi-angle studio portraits, and reproducible prompt templates for visual content creators.
